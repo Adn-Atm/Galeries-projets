@@ -67,6 +67,16 @@ const PORTFOLIO_DATA = {
       link: "",   // ex: "https://github.com/..." (lien externe)
     },
     {
+      title: "Récupération du soufre du phosphogypse : étude de prédimensionnement",
+      description:
+        "À l'issue d'une analyse multicritère comparant six procédés de valorisation du phosphogypse, la réduction thermique en four rotatif à moufle sous atmosphère contrôlée CO/CO2 s'impose comme la voie optimale. La modélisation thermodynamique (ΔG°(T)) permet de délimiter précisément la fenêtre opératoire CO/CO2 favorisant la décomposition sélective du sulfate de calcium en chaux vive (CaO) et dioxyde de soufre (SO2) tout en évitant la formation de sulfure de calcium (CaS), servant de base au dimensionnement complet d'une unité industrielle de 41 t/j : bilans matière et thermique, four rotatif de 1,70 × 25,5 m, train d'épuration des gaz et atelier d'acide sulfurique par double absorption. Enfin, l'étude technico-économique situe le seuil de rentabilité autour de 984 USD/t S, tandis qu'une analyse des risques HAZOP simplifiée encadre la sûreté du procédé, en intégrant spécifiquement la gestion radiologique liée à la concentration des radionucléides naturels (NORM).",
+      tags: ["Phosphogypse"],
+      files: [
+        { name: "Rapport Chimie industriel", path: "Rapport Chimie industriel.pdf" },
+      ],
+      link: "",   // ex: "https://github.com/..." (lien externe)
+    },
+    {
       title: "Essaie d'explication des 16h de repos du blé apres conditionement",
       description:
         "Modélisation du phenomene par un model simplifié qui à été utilisé comme source alimentant le DOE par plan Box-Bekhnen ayant 3 facteurs chacun a 3 niveau et avec l'humidité à instant t commme réponse. ce traibaille a été effectué dù au fait d'indiponibilité de materiel d'experimentation laboratoire",
